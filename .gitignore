@@ -1,0 +1,12 @@
+# Compiled objects & binaries
+*.o
+*.obj
+*.exe
+*.out
+
+# Libraries & build folders
+*.a
+*.so
+*.dll
+*.dylib
+build/
